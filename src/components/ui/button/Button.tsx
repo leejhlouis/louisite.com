@@ -4,7 +4,7 @@ import Link from 'next/link'
 import ButtonProps from '@/types/components/buttons/ButtonProps'
 
 const buttonVariants = cva(
-  'group/btn relative inline-flex w-fit select-none items-center gap-1.5 font-medium transition-all duration-300 ease-in-out',
+  'group/btn relative inline-flex w-fit items-center gap-1.5 font-medium transition-all duration-300 ease-in-out select-none',
   {
     variants: {
       variant: {
@@ -24,7 +24,7 @@ const buttonVariants = cva(
       {
         variant: 'ghost',
         active: true,
-        class: 'font-extrabold text-primary-dark dark:text-primary-light'
+        class: 'text-primary-dark dark:text-primary-light font-extrabold'
       },
       {
         variant: 'ghost',
@@ -47,14 +47,14 @@ const buttonVariants = cva(
         inverted: false,
         class: clsx(
           'border-primary-dark/20 bg-primary-dark text-white',
-          'shadow-sm hover:-translate-y-0.5 hover:bg-primary-lighter-dark dark:border-primary-light/20 dark:bg-primary-light dark:text-slate-950 dark:hover:bg-primary-lighter'
+          'hover:bg-primary-lighter-dark dark:border-primary-light/20 dark:bg-primary-light dark:hover:bg-primary-lighter shadow-sm hover:-translate-y-0.5 dark:text-slate-950'
         )
       },
       {
         variant: 'filled',
         inverted: true,
         class:
-          'border-slate-500/25 bg-white/20 text-default-dark hover:-translate-y-0.5 hover:border-primary-dark hover:text-primary-dark dark:border-slate-500/30 dark:bg-primary-dark/10 dark:text-default-light dark:hover:border-primary-light dark:hover:text-primary-light'
+          'text-default-dark hover:border-primary-dark hover:text-primary-dark dark:bg-primary-dark/10 dark:text-default-light dark:hover:border-primary-light dark:hover:text-primary-light border-slate-500/25 bg-white/20 hover:-translate-y-0.5 dark:border-slate-500/30'
       }
     ],
     defaultVariants: {

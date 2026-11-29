@@ -8,109 +8,271 @@
         "role": "neutral",
         "displayName": "Warm Canvas",
         "canonical": "#f6f3ed",
-        "tonalRamp": ["#0d0c11", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#d2cad6", "#f6f3ed"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#d2cad6",
+          "#f6f3ed"
+        ]
       },
       "surface-light": {
         "role": "neutral",
         "displayName": "Warm Surface",
         "canonical": "#fcfaf6",
-        "tonalRamp": ["#0d0c11", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#f6f3ed", "#fcfaf6"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#f6f3ed",
+          "#fcfaf6"
+        ]
       },
       "elevated-light": {
         "role": "neutral",
         "displayName": "Elevated White",
         "canonical": "#ffffff",
-        "tonalRamp": ["#0d0c11", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#d2cad6", "#fcfaf6", "#ffffff"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#d2cad6",
+          "#fcfaf6",
+          "#ffffff"
+        ]
       },
       "ink-light": {
         "role": "neutral",
         "displayName": "Violet Ink",
         "canonical": "#201b27",
-        "tonalRamp": ["#0d0c11", "#141219", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#141219",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#f4f0f8"
+        ]
       },
       "muted-light": {
         "role": "neutral",
         "displayName": "Muted Plum Gray",
         "canonical": "#635b6c",
-        "tonalRamp": ["#0d0c11", "#141219", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#141219",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#f4f0f8"
+        ]
       },
       "line-light": {
         "role": "neutral",
         "displayName": "Warm Lavender Line",
         "canonical": "#d2cad6",
-        "tonalRamp": ["#0d0c11", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#d2cad6", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#d2cad6",
+          "#f4f0f8"
+        ]
       },
       "signal-light": {
         "role": "primary",
         "displayName": "Signal Violet",
         "canonical": "#6d28d9",
-        "tonalRamp": ["#2e1065", "#4c1d95", "#5b21b6", "#6d28d9", "#7c3aed", "#8b5cf6", "#c4b5fd", "#ede9fe"]
+        "tonalRamp": [
+          "#2e1065",
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#7c3aed",
+          "#8b5cf6",
+          "#c4b5fd",
+          "#ede9fe"
+        ]
       },
       "canvas-dark": {
         "role": "neutral",
         "displayName": "Near-Black Canvas",
         "canonical": "#0d0c11",
-        "tonalRamp": ["#0d0c11", "#141219", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#141219",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#f4f0f8"
+        ]
       },
       "surface-dark": {
         "role": "neutral",
         "displayName": "Dark Plum Surface",
         "canonical": "#141219",
-        "tonalRamp": ["#0d0c11", "#141219", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#141219",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#f4f0f8"
+        ]
       },
       "elevated-dark": {
         "role": "neutral",
         "displayName": "Elevated Plum",
         "canonical": "#1b1821",
-        "tonalRamp": ["#0d0c11", "#141219", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#141219",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#f4f0f8"
+        ]
       },
       "ink-dark": {
         "role": "neutral",
         "displayName": "Soft White Ink",
         "canonical": "#f4f0f8",
-        "tonalRamp": ["#0d0c11", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#d2cad6", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#d2cad6",
+          "#f4f0f8"
+        ]
       },
       "muted-dark": {
         "role": "neutral",
         "displayName": "Muted Lavender Gray",
         "canonical": "#aba2b5",
-        "tonalRamp": ["#0d0c11", "#141219", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#141219",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#f4f0f8"
+        ]
       },
       "line-dark": {
         "role": "neutral",
         "displayName": "Dark Lavender Line",
         "canonical": "#3d3745",
-        "tonalRamp": ["#0d0c11", "#141219", "#1b1821", "#201b27", "#3d3745", "#635b6c", "#aba2b5", "#f4f0f8"]
+        "tonalRamp": [
+          "#0d0c11",
+          "#141219",
+          "#1b1821",
+          "#201b27",
+          "#3d3745",
+          "#635b6c",
+          "#aba2b5",
+          "#f4f0f8"
+        ]
       },
       "signal-dark": {
         "role": "primary",
         "displayName": "Luminous Violet",
         "canonical": "#c4a0ff",
-        "tonalRamp": ["#2e1065", "#4c1d95", "#5b21b6", "#6d28d9", "#7c3aed", "#a78bfa", "#c4a0ff", "#ede9fe"]
+        "tonalRamp": [
+          "#2e1065",
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#7c3aed",
+          "#a78bfa",
+          "#c4a0ff",
+          "#ede9fe"
+        ]
       },
       "action-light": {
         "role": "primary",
         "displayName": "Action Violet",
         "canonical": "#7c3aed",
-        "tonalRamp": ["#2e1065", "#4c1d95", "#5b21b6", "#6d28d9", "#7c3aed", "#8b5cf6", "#c4b5fd", "#ede9fe"]
+        "tonalRamp": [
+          "#2e1065",
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#7c3aed",
+          "#8b5cf6",
+          "#c4b5fd",
+          "#ede9fe"
+        ]
       },
       "action-light-hover": {
         "role": "primary",
         "displayName": "Action Violet Hover",
         "canonical": "#8b5cf6",
-        "tonalRamp": ["#2e1065", "#4c1d95", "#5b21b6", "#6d28d9", "#7c3aed", "#8b5cf6", "#c4b5fd", "#ede9fe"]
+        "tonalRamp": [
+          "#2e1065",
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#7c3aed",
+          "#8b5cf6",
+          "#c4b5fd",
+          "#ede9fe"
+        ]
       },
       "action-dark": {
         "role": "primary",
         "displayName": "Light Action Violet",
         "canonical": "#a78bfa",
-        "tonalRamp": ["#2e1065", "#4c1d95", "#5b21b6", "#6d28d9", "#7c3aed", "#a78bfa", "#c4b5fd", "#ede9fe"]
+        "tonalRamp": [
+          "#2e1065",
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#7c3aed",
+          "#a78bfa",
+          "#c4b5fd",
+          "#ede9fe"
+        ]
       },
       "action-dark-hover": {
         "role": "primary",
         "displayName": "Light Action Violet Hover",
         "canonical": "#c4b5fd",
-        "tonalRamp": ["#2e1065", "#4c1d95", "#5b21b6", "#6d28d9", "#7c3aed", "#a78bfa", "#c4b5fd", "#ede9fe"]
+        "tonalRamp": [
+          "#2e1065",
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#7c3aed",
+          "#a78bfa",
+          "#c4b5fd",
+          "#ede9fe"
+        ]
       }
     },
     "typographyMeta": {
@@ -118,7 +280,10 @@
       "headline": { "displayName": "Headline", "purpose": "Page-level headings." },
       "title": { "displayName": "Title", "purpose": "Section headings." },
       "body": { "displayName": "Body", "purpose": "Interface and long-form reading text." },
-      "label": { "displayName": "Technical Label", "purpose": "Eyebrows, badges, and code-oriented metadata." }
+      "label": {
+        "displayName": "Technical Label",
+        "purpose": "Eyebrows, badges, and code-oriented metadata."
+      }
     },
     "shadows": [
       {
@@ -248,12 +413,36 @@
       "Short upward transitions and underline reveals for interactive feedback."
     ],
     "rules": [
-      { "name": "The Paired-Role Rule", "body": "Every theme change swaps semantic values, not component structure or hierarchy.", "section": "colors" },
-      { "name": "The Violet Signal Rule", "body": "Violet is the only recurring chromatic action family; neutral surfaces carry the rest of the interface.", "section": "colors" },
-      { "name": "The Mono-as-Signal Rule", "body": "Monospace is reserved for technical labels, introductory accents, badges, and code rather than long-form body copy.", "section": "typography" },
-      { "name": "The Narrow Reading Rule", "body": "Articles and biography content narrow independently of the broader project grid so line length remains comfortable.", "section": "layout" },
-      { "name": "The Layer-before-Shadow Rule", "body": "Use border, tone, translucency, or blur before adding elevation; stronger shadow belongs to floating or interactive states.", "section": "elevation" },
-      { "name": "The Nested Radius Rule", "body": "Smaller elements inside a larger rounded container use the next smaller radius step, as seen in project cards, icon wells, and link controls.", "section": "shapes" }
+      {
+        "name": "The Paired-Role Rule",
+        "body": "Every theme change swaps semantic values, not component structure or hierarchy.",
+        "section": "colors"
+      },
+      {
+        "name": "The Violet Signal Rule",
+        "body": "Violet is the only recurring chromatic action family; neutral surfaces carry the rest of the interface.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono-as-Signal Rule",
+        "body": "Monospace is reserved for technical labels, introductory accents, badges, and code rather than long-form body copy.",
+        "section": "typography"
+      },
+      {
+        "name": "The Narrow Reading Rule",
+        "body": "Articles and biography content narrow independently of the broader project grid so line length remains comfortable.",
+        "section": "layout"
+      },
+      {
+        "name": "The Layer-before-Shadow Rule",
+        "body": "Use border, tone, translucency, or blur before adding elevation; stronger shadow belongs to floating or interactive states.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Nested Radius Rule",
+        "body": "Smaller elements inside a larger rounded container use the next smaller radius step, as seen in project cards, icon wells, and link controls.",
+        "section": "shapes"
+      }
     ],
     "dos": [
       "Do use semantic light/dark token pairs so role and hierarchy survive theme changes.",

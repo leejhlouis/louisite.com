@@ -8,23 +8,24 @@ p1_count: 3
 timestamp: 2026-08-29T09-39-35Z
 slug: src-app-main-page-tsx
 ---
+
 Method: dual-agent (A: /root/design_review · B: /root/detector_evidence)
 
 ## Design Health Score
 
-| # | Heuristic | Score | Key issue |
-|---|---|---:|---|
-| 1 | Visibility of System Status | 2/4 | Active navigation is visible, but theme state and mobile-menu expansion are not announced clearly. |
-| 2 | Match System / Real World | 3/4 | The role and calls to action are plain, while the project evidence leans on unexplained framework names and icon glyphs. |
-| 3 | User Control and Freedom | 2/4 | Routes are easy to leave, but the mobile disclosure lacks Escape dismissal, outside-click dismissal, and an exposed expanded state. |
-| 4 | Consistency and Standards | 3/4 | Color, typography, geometry, and themes are cohesive; icon-only actions and duplicate back-to-top patterns weaken consistency. |
-| 5 | Error Prevention | 3/4 | This is a low-risk static surface, but stale or insecure live-project links are not visibly qualified. |
-| 6 | Recognition Rather Than Recall | 2/4 | Navigation is labeled; project, social, and contact actions rely visually on glyph recognition. |
-| 7 | Flexibility and Efficiency | n/a | Accelerators are not material to this portfolio surface. |
-| 8 | Aesthetic and Minimalist Design | 2/4 | The hero is focused, but nine equally weighted featured cards flatten hierarchy and produce a repetitive catalog. |
-| 9 | Error Recovery | n/a | The homepage has no meaningful error-producing task. |
-| 10 | Help and Documentation | n/a | Contextual help is not expected on this Experience surface. |
-| **Total** |  | **17/28** | **Acceptable (61%)** |
+| #         | Heuristic                       |     Score | Key issue                                                                                                                           |
+| --------- | ------------------------------- | --------: | ----------------------------------------------------------------------------------------------------------------------------------- |
+| 1         | Visibility of System Status     |       2/4 | Active navigation is visible, but theme state and mobile-menu expansion are not announced clearly.                                  |
+| 2         | Match System / Real World       |       3/4 | The role and calls to action are plain, while the project evidence leans on unexplained framework names and icon glyphs.            |
+| 3         | User Control and Freedom        |       2/4 | Routes are easy to leave, but the mobile disclosure lacks Escape dismissal, outside-click dismissal, and an exposed expanded state. |
+| 4         | Consistency and Standards       |       3/4 | Color, typography, geometry, and themes are cohesive; icon-only actions and duplicate back-to-top patterns weaken consistency.      |
+| 5         | Error Prevention                |       3/4 | This is a low-risk static surface, but stale or insecure live-project links are not visibly qualified.                              |
+| 6         | Recognition Rather Than Recall  |       2/4 | Navigation is labeled; project, social, and contact actions rely visually on glyph recognition.                                     |
+| 7         | Flexibility and Efficiency      |       n/a | Accelerators are not material to this portfolio surface.                                                                            |
+| 8         | Aesthetic and Minimalist Design |       2/4 | The hero is focused, but nine equally weighted featured cards flatten hierarchy and produce a repetitive catalog.                   |
+| 9         | Error Recovery                  |       n/a | The homepage has no meaningful error-producing task.                                                                                |
+| 10        | Help and Documentation          |       n/a | Contextual help is not expected on this Experience surface.                                                                         |
+| **Total** |                                 | **17/28** | **Acceptable (61%)**                                                                                                                |
 
 ## Design Specificity Verdict
 

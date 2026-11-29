@@ -2,7 +2,7 @@ import { cva } from 'class-variance-authority'
 import UnderlineProps from '@/types/components/UnderlineProps'
 
 const underlineBarVariants = cva(
-  'absolute inset-x-0 bottom-0.5 w-0 transition-width duration-300 group-hover/underline:w-full',
+  'transition-width absolute inset-x-0 bottom-0.5 w-0 duration-300 group-hover/underline:w-full',
   {
     variants: {
       type: {

@@ -22,7 +22,7 @@ To prevent stuff from bloating the single index page, I decided to build a multi
 
 Originally, I intended to feature a detailed page for each work. However, amidst the development phase, I personally thought that it would be better if I include them on their respective GitHub repository’s `README.md` for easier content management.
 
-On top of that, I implemented glassmorphism—a frosted glass effect popularized by [Michal Malewicz](https://uxdesign.cc/glassmorphism-in-user-interfaces-1f39bb1308c9)—in the navbar with Tailwind CSS’s [backdrop blur](https://tailwindcss.com/docs/backdrop-blur) utility classes. I also created a dark mode for this iteration by utilizing Tailwind CSS’s [dark mode variant](https://tailwindcss.com/docs/dark-mode). By default, this website uses the users’ preferred color theme, although the users can also manually override the theme.
+On top of that, I implemented glassmorphism—a frosted glass effect popularized by [Michal Malewicz](https://uxdesign.cc/glassmorphism-in-user-interfaces-1f39bb1308c9)—in the navbar with Tailwind CSS’s [backdrop blur](https://tailwindcss.com/docs/backdrop-blur) utility classes. I also created a dark mode for this iteration by utilizing Tailwind CSS’s [dark mode variant](https://tailwindcss.com/docs/dark-mode). The current site defaults to dark mode and remembers the theme visitors select.
 
 ### Technologies
 
@@ -30,30 +30,15 @@ The website was initially bootstrapped with [Create React App](https://create-re
 
 In 2023, I [migrated](https://github.com/leejhlouis/louisite.com/pull/9) CRA to [Vite](https://vitejs.dev/), a simpler and faster build tool alternative to CRA.
 
-## How to run the website locally
+## Local development
 
-1. Clone this repository to your local machine
+Use the Node.js version in `.nvmrc` and the pnpm version declared in `package.json`.
 
-```
+```sh
 git clone https://github.com/leejhlouis/louisite.com.git
-```
-
-2. Change directory to `/louisite.com`, the project directory
-
-```
 cd louisite.com
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
-3. Install the dependencies locally (**make sure to have Node.js or any other package manager installed**)
-
-```
-npm install
-```
-
-4. Run the website in the development mode
-
-```
-npm run dev
-```
-
-5. Open http://localhost:5173 to view the website.
+Open <http://localhost:3000>. Run `pnpm lint`, `pnpm typecheck`, `pnpm format:check`, and `pnpm build` before submitting changes.

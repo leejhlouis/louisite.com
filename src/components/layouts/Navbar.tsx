@@ -7,7 +7,7 @@ export default function Navbar() {
   return (
     <nav
       aria-label='Primary navigation'
-      className='fixed top-0 z-50 w-full border-b border-line/70 bg-canvas/20 backdrop-blur-xl'
+      className='border-line/70 bg-canvas/20 fixed top-0 z-50 w-full border-b backdrop-blur-xl'
     >
       <div className='container flex max-w-7xl flex-wrap items-center justify-between py-3'>
         <Title size='sm' />

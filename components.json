@@ -3,6 +3,18 @@
   "style": "new-york",
   "rsc": true,
   "tsx": true,
-  "tailwind": { "config": "", "css": "src/styles/main.css", "baseColor": "neutral", "cssVariables": true, "prefix": "" },
-  "aliases": { "components": "@/components", "utils": "@/utils", "ui": "@/components/ui", "lib": "@/lib", "hooks": "@/hooks" }
+  "tailwind": {
+    "config": "",
+    "css": "src/styles/main.css",
+    "baseColor": "neutral",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/utils",
+    "ui": "@/components/ui",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
+  }
 }

@@ -1,7 +1,7 @@
 'use client'
 
 import Section from '@/components/layouts/Section'
-import useFadeInMounted from '@/hooks/useFadeInMounted'
+import useMounted from '@/hooks/useMounted'
 import ComponentProps from '@/types/components/ComponentProps'
 import clsx from 'clsx'
 
@@ -12,10 +12,10 @@ export default function FadeInSection({
 }: ComponentProps & {
   maxWidthClass?: string
 }) {
-  const { animationClass } = useFadeInMounted()
+  const mounted = useMounted()
 
   return (
-    <Section className={clsx(animationClass, className)} maxWidthClass={maxWidthClass}>
+    <Section className={clsx(mounted && 'animate-start', className)} maxWidthClass={maxWidthClass}>
       {children}
     </Section>
   )

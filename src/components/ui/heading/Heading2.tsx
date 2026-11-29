@@ -7,7 +7,7 @@ export default function Heading2({ id, className, children }: ComponentProps) {
       id={id}
       className={clsx(
         className,
-        'py-4 text-2xl font-bold tracking-[-0.025em] text-ink md:text-3xl'
+        'text-ink py-4 text-2xl font-bold tracking-[-0.025em] md:text-3xl'
       )}
     >
       {children}

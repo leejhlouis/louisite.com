@@ -77,14 +77,14 @@ export const metadata: Metadata = {
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang='en' suppressHydrationWarning className={`${geist.variable} ${geistMono.variable}`}>
-      <body className='overflow-x-hidden bg-canvas text-ink antialiased'>
+      <body className='bg-canvas text-ink overflow-x-hidden antialiased'>
         <SiteJsonLd />
         <BackgroundGradients />
         <div className='relative z-10 min-h-screen'>
           <PageWrapper>
             <a
               href='#main-content'
-              className='sr-only fixed left-4 top-4 z-[60] rounded-lg bg-surface px-4 py-2 font-semibold text-ink shadow-editorial focus:not-sr-only'
+              className='bg-surface text-ink shadow-editorial sr-only fixed top-4 left-4 z-[60] rounded-lg px-4 py-2 font-semibold focus:not-sr-only'
             >
               Skip to content
             </a>

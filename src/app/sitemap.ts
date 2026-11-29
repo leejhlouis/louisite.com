@@ -6,24 +6,20 @@ import { projects } from '@/constants/projects'
 import { getProjectCaseStudies } from '@/lib/projectCaseStudies'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [posts, projectCaseStudies] = await Promise.all([getPosts(), getProjectCaseStudies()])
+  const posts = await getPosts()
   const pages: MetadataRoute.Sitemap = siteRoutes.map(route => ({
-    url: route.href === '/' ? siteConfig.url : `${siteConfig.url}${route.href}`,
-    ...route.sitemap
+    url: route.href === '/' ? siteConfig.url : `${siteConfig.url}${route.href}`
   }))
 
   const articles: MetadataRoute.Sitemap = posts.map(post => ({
-    url: `${siteConfig.url}/blog/${post.slug}`,
-    lastModified: post.publishedAt
+    url: `${siteConfig.url}/blog/${post.slug}`
   }))
 
-  const caseStudySlugs = new Set(projectCaseStudies.map(caseStudy => caseStudy.slug))
+  const caseStudySlugs = new Set(getProjectCaseStudies().map(caseStudy => caseStudy.slug))
   const caseStudies: MetadataRoute.Sitemap = projects
     .filter(project => project.caseStudy && caseStudySlugs.has(project.slug))
     .map(project => ({
-      url: `${siteConfig.url}/projects/${project.slug}`,
-      lastModified: projectCaseStudies.find(caseStudy => caseStudy.slug === project.slug)!
-        .publishedAt
+      url: `${siteConfig.url}/projects/${project.slug}`
     }))
 
   return [...pages, ...caseStudies, ...articles]

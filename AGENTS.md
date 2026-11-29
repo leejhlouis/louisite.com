@@ -2,17 +2,17 @@
 
 ## Project structure and module organization
 
-This Next.js 15 portfolio uses React, TypeScript, MDX, and Tailwind CSS. Routes live in `src/app/`; `(main)` contains the primary pages. Organize reusable UI under `src/components/`. Put hooks in `src/hooks/`, data in `src/constants/`, types in `src/types/`, utilities in `src/utils/`, and posts in `src/content/posts/`. Store assets in `public/` and global styles in `src/styles/main.css`.
+This Next.js portfolio uses React, TypeScript, MDX, and Tailwind CSS. Routes live in `src/app/`; `(main)` contains the primary pages. Organize reusable UI under `src/components/`. Put hooks in `src/hooks/`, data in `src/constants/`, types in `src/types/`, utilities in `src/utils/`, and posts in `src/content/posts/`. Store assets in `public/` and global styles in `src/styles/main.css`.
 
 ## Build, test, and development commands
 
-- `npm install` installs dependencies from `package-lock.json`.
-- `npm run dev` starts the local server at `http://localhost:3000`.
-- `npm run build` catches compilation and type errors.
-- `npm run start` serves the production build.
-- `npm run lint` checks TypeScript and TSX with zero warnings allowed.
-- `npm run prettier:check` verifies formatting; `npm run prettier:write` applies it.
-- `npx tsc --noEmit` runs strict TypeScript validation.
+- `pnpm install --frozen-lockfile` installs dependencies from `pnpm-lock.yaml`.
+- `pnpm dev` starts the local server at `http://localhost:3000`.
+- `pnpm build` catches compilation and type errors.
+- `pnpm start` serves the production build.
+- `pnpm lint` checks TypeScript and TSX with zero warnings allowed.
+- `pnpm format:check` verifies formatting; `pnpm format` applies it.
+- `pnpm typecheck` runs strict TypeScript validation.
 
 ## Coding style and naming conventions
 
@@ -24,9 +24,11 @@ Treat `PRODUCT.md` and `DESIGN.md` as sources of truth. Preserve the LOUI**SITE*
 
 Maintain the warm neutral, violet-accented system in both themes. Use semantic light/dark token pairs without changing hierarchy or geometry. Reserve violet for interactive signals. Use Geist for reading and Geist Mono for labels or code. Follow the 4 px spacing rhythm and 6 px, 8 px, 12 px, and 16 px radius scale. Prefer borders, tone, translucency, and blur over heavy shadows. Preserve keyboard focus, reduced motion, responsive layouts, and narrow reading widths.
 
+**Non-negotiable:** Preserve the existing fade-in with its upward motion and staggered timing, and keep the homepage hero’s animated gradient on “web interfaces” and “backend systems.” Keep content visible before hydration and honor reduced motion with a still gradient and no entrance animation.
+
 ## Testing guidelines
 
-No automated test framework or coverage target exists. Run `npm run lint`, `npx tsc --noEmit`, and `npm run build`. Check affected routes in both themes, at mobile and desktop widths, with keyboard navigation and reduced motion. Name future tests `*.test.ts` or `*.test.tsx`.
+No automated test framework or coverage target exists. Run `pnpm lint`, `pnpm typecheck`, and `pnpm build`. Check affected routes in both themes, at mobile and desktop widths, with keyboard navigation and reduced motion. Name future tests `*.test.ts` or `*.test.tsx`.
 
 ## Commit and pull request guidelines
 

@@ -2,107 +2,107 @@
 name: louisite
 description: A warm, violet-accented portfolio system for presenting software engineering work.
 colors:
-  canvas-light: "#f6f3ed"
-  surface-light: "#fcfaf6"
-  elevated-light: "#ffffff"
-  ink-light: "#201b27"
-  muted-light: "#635b6c"
-  line-light: "#d2cad6"
-  signal-light: "#6d28d9"
-  canvas-dark: "#0d0c11"
-  surface-dark: "#141219"
-  elevated-dark: "#1b1821"
-  ink-dark: "#f4f0f8"
-  muted-dark: "#aba2b5"
-  line-dark: "#3d3745"
-  signal-dark: "#c4a0ff"
-  action-light: "#7c3aed"
-  action-light-hover: "#8b5cf6"
-  action-dark: "#a78bfa"
-  action-dark-hover: "#c4b5fd"
+  canvas-light: '#f6f3ed'
+  surface-light: '#fcfaf6'
+  elevated-light: '#ffffff'
+  ink-light: '#201b27'
+  muted-light: '#635b6c'
+  line-light: '#d2cad6'
+  signal-light: '#6d28d9'
+  canvas-dark: '#0d0c11'
+  surface-dark: '#141219'
+  elevated-dark: '#1b1821'
+  ink-dark: '#f4f0f8'
+  muted-dark: '#aba2b5'
+  line-dark: '#3d3745'
+  signal-dark: '#c4a0ff'
+  action-light: '#7c3aed'
+  action-light-hover: '#8b5cf6'
+  action-dark: '#a78bfa'
+  action-dark-hover: '#c4b5fd'
 typography:
   display:
-    fontFamily: "Geist, system-ui, sans-serif"
-    fontSize: "2.25rem"
+    fontFamily: 'Geist, system-ui, sans-serif'
+    fontSize: '2.25rem'
     fontWeight: 700
     lineHeight: 1
-    letterSpacing: "-0.025em"
+    letterSpacing: '-0.025em'
   headline:
-    fontFamily: "Geist, system-ui, sans-serif"
-    fontSize: "1.75rem"
+    fontFamily: 'Geist, system-ui, sans-serif'
+    fontSize: '1.75rem'
     fontWeight: 700
     lineHeight: 1.2
-    letterSpacing: "-0.025em"
+    letterSpacing: '-0.025em'
   title:
-    fontFamily: "Geist, system-ui, sans-serif"
-    fontSize: "1.5rem"
+    fontFamily: 'Geist, system-ui, sans-serif'
+    fontSize: '1.5rem'
     fontWeight: 700
     lineHeight: 1.3
-    letterSpacing: "normal"
+    letterSpacing: 'normal'
   body:
-    fontFamily: "Geist, system-ui, sans-serif"
-    fontSize: "1rem"
+    fontFamily: 'Geist, system-ui, sans-serif'
+    fontSize: '1rem'
     fontWeight: 400
     lineHeight: 1.75
-    letterSpacing: "normal"
+    letterSpacing: 'normal'
   label:
-    fontFamily: "Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
-    fontSize: "0.7rem"
+    fontFamily: 'Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace'
+    fontSize: '0.7rem'
     fontWeight: 600
     lineHeight: 1.4
-    letterSpacing: "0.18em"
+    letterSpacing: '0.18em'
 rounded:
-  md: "6px"
-  lg: "8px"
-  xl: "12px"
-  2xl: "16px"
-  full: "9999px"
+  md: '6px'
+  lg: '8px'
+  xl: '12px'
+  2xl: '16px'
+  full: '9999px'
 spacing:
-  xs: "4px"
-  sm: "8px"
-  md: "16px"
-  lg: "24px"
-  xl: "32px"
-  section-mobile: "24px"
-  section-desktop: "48px"
-  navbar-offset: "72px"
+  xs: '4px'
+  sm: '8px'
+  md: '16px'
+  lg: '24px'
+  xl: '32px'
+  section-mobile: '24px'
+  section-desktop: '48px'
+  navbar-offset: '72px'
 components:
   button-primary-light:
-    backgroundColor: "{colors.action-light}"
-    textColor: "{colors.elevated-light}"
-    rounded: "{rounded.xl}"
-    padding: "8px 16px"
+    backgroundColor: '{colors.action-light}'
+    textColor: '{colors.elevated-light}'
+    rounded: '{rounded.xl}'
+    padding: '8px 16px'
   button-primary-dark:
-    backgroundColor: "{colors.action-dark}"
-    textColor: "{colors.canvas-dark}"
-    rounded: "{rounded.xl}"
-    padding: "8px 16px"
+    backgroundColor: '{colors.action-dark}'
+    textColor: '{colors.canvas-dark}'
+    rounded: '{rounded.xl}'
+    padding: '8px 16px'
   button-ghost:
-    textColor: "{colors.ink-light}"
-    rounded: "{rounded.md}"
-    padding: "2px 4px"
+    textColor: '{colors.ink-light}'
+    rounded: '{rounded.md}'
+    padding: '2px 4px'
   badge-light:
-    backgroundColor: "rgb(124 58 237 / 0.1)"
-    textColor: "{colors.action-light}"
-    typography: "{typography.label}"
-    rounded: "{rounded.lg}"
-    padding: "4px 8px"
+    backgroundColor: 'rgb(124 58 237 / 0.1)'
+    textColor: '{colors.action-light}'
+    typography: '{typography.label}'
+    rounded: '{rounded.lg}'
+    padding: '4px 8px'
   badge-dark:
-    backgroundColor: "rgb(167 139 250 / 0.1)"
-    textColor: "{colors.action-dark}"
-    typography: "{typography.label}"
-    rounded: "{rounded.lg}"
-    padding: "4px 8px"
+    backgroundColor: 'rgb(167 139 250 / 0.1)'
+    textColor: '{colors.action-dark}'
+    typography: '{typography.label}'
+    rounded: '{rounded.lg}'
+    padding: '4px 8px'
   project-card-light:
-    backgroundColor: "rgb(252 250 246 / 0.8)"
-    textColor: "{colors.ink-light}"
-    rounded: "{rounded.2xl}"
-    padding: "24px"
+    backgroundColor: 'rgb(252 250 246 / 0.8)'
+    textColor: '{colors.ink-light}'
+    rounded: '{rounded.2xl}'
+    padding: '24px'
   project-card-dark:
-    backgroundColor: "rgb(20 18 25 / 0.8)"
-    textColor: "{colors.ink-dark}"
-    rounded: "{rounded.2xl}"
-    padding: "24px"
+    backgroundColor: 'rgb(20 18 25 / 0.8)'
+    textColor: '{colors.ink-dark}'
+    rounded: '{rounded.2xl}'
+    padding: '24px'
 ---
 
 # Design System: louisite
@@ -264,8 +264,8 @@ editorial shadow. Theme and menu actions use bordered 12px icon buttons.
 
 ### Hero Highlight
 
-Hero emphasis uses the semantic signal violet as a static text color. This keeps the strongest
-statement inside the one-accent system and remains still for reduced-motion users.
+Hero emphasis uses a rotating violet-to-indigo gradient on “web interfaces” and “backend
+systems.” The gradient stays still for reduced-motion users.
 
 ### Entry Motion
 

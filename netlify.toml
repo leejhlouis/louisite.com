@@ -1,5 +1,5 @@
 [build.environment]
-  NODE_VERSION = "20.20.2"
+  NODE_VERSION = "24.22.3"
 
 [[headers]]
   for = "/*"

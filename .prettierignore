@@ -3,3 +3,10 @@ dist
 .next
 .source
 pnpm-lock.yaml
+
+# Local artifacts and generated framework types
+.local/
+next-env.d.ts
+
+# Keep historical blog post untouched
+src/content/posts/how-i-build-my-portfolio-site-with-react-typescript-and-tailwind-css.mdx

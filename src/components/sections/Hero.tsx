@@ -23,7 +23,7 @@ export default function Hero() {
         </p>
         <h1
           className={clsx(
-            'animate-fade-in delay-200!',
+            'animate-fade-in [--fade-in-delay:200ms]',
             'text-ink text-4xl text-balance lg:text-6xl',
             'font-bold tracking-tight wrap-break-word'
           )}
@@ -31,14 +31,18 @@ export default function Hero() {
           3+ years building <HighlightText>web interfaces</HighlightText> and{' '}
           <HighlightText>backend systems.</HighlightText>
         </h1>
-        <p className={clsx('animate-fade-in text-muted max-w-2xl pb-0 delay-300! lg:text-lg')}>
+        <p
+          className={clsx(
+            'animate-fade-in text-muted max-w-2xl pb-0 [--fade-in-delay:300ms] lg:text-lg'
+          )}
+        >
           Software Engineer at{' '}
           <InlineLink href='https://traveloka.com' inverted>
             Traveloka
           </InlineLink>{' '}
           specializing in Spring Boot and Next.js.
         </p>
-        <div className='flex flex-wrap gap-3'>
+        <div className='animate-fade-in flex flex-wrap gap-3 [--fade-in-delay:400ms]'>
           <Button icon={<RiArrowDownLine />} iconPosition='right' href='#projects' variant='filled'>
             View projects
           </Button>
@@ -46,7 +50,7 @@ export default function Hero() {
             About me
           </Button>
         </div>
-        <SocialMediaLinks className={clsx('animate-fade-in delay-500!', 'mt-6')} />
+        <SocialMediaLinks className={clsx('animate-fade-in [--fade-in-delay:500ms]', 'mt-6')} />
       </div>
     </FadeInSection>
   )

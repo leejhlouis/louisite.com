@@ -70,22 +70,22 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <Eyebrow className='pb-5'>
             By Louis Gustavo · {formatPostDate(post.publishedAt)} · {post.readingTime} min read
           </Eyebrow>
-          <h1 className='text-balance text-4xl font-semibold leading-tight tracking-[-0.045em] text-ink sm:text-6xl'>
+          <h1 className='text-ink text-4xl leading-tight font-semibold tracking-[-0.045em] text-balance sm:text-6xl'>
             {post.title}
           </h1>
-          <p className='text-pretty mt-6 pb-0 text-lg leading-8 text-muted'>{post.description}</p>
+          <p className='text-muted mt-6 pb-0 text-lg leading-8 text-pretty'>{post.description}</p>
           <Separator className='mt-10' />
         </header>
         <Prose className='mt-12'>
           <Content components={getMDXComponents()} />
         </Prose>
         {post.originalUrl ? (
-          <div className='mt-14 border-t border-line pt-8'>
+          <div className='border-line mt-14 border-t pt-8'>
             <a
               href={post.originalUrl}
               target='_blank'
               rel='noreferrer'
-              className='inline-flex items-center gap-2 text-sm font-semibold text-muted hover:text-signal'
+              className='text-muted hover:text-signal inline-flex items-center gap-2 text-sm font-semibold'
             >
               Originally published on Medium <RiExternalLinkLine size={17} />
             </a>

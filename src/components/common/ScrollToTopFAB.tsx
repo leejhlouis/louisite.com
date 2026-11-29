@@ -24,7 +24,7 @@ export default function ScrollToTopFAB() {
   })
 
   return (
-    <div className='fixed bottom-0 right-0 z-40 mb-6 mr-6'>
+    <div className='fixed right-0 bottom-0 z-40 mr-6 mb-6'>
       <IconButton
         className={clsx('duration-300', {
           'opacity-100': isButtonVisible,
