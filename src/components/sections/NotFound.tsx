@@ -23,18 +23,18 @@ export default function NotFound() {
       >
         <Heading1
           className={clsx(
-            'animate-enter',
+            'animate-fade-in',
             'text-violet-950 dark:text-violet-50',
             'text-4xl md:text-center md:text-5xl'
           )}
         >
           The page is not available
         </Heading1>
-        <p className={clsx('animate-enter', 'mb-4 text-lg md:text-center md:text-xl')}>
+        <p className={clsx('animate-fade-in', 'mb-4 text-lg md:text-center md:text-xl')}>
           Oh, snap! You&apos;re in the middle of nowhere, but don&apos;t worry, returning home is
           just one click away.
         </p>
-        <Button icon={<RiArrowLeftLine />} className='animate-enter pl-1 md:mx-auto' href='/'>
+        <Button icon={<RiArrowLeftLine />} className='animate-fade-in pl-1 md:mx-auto' href='/'>
           Go home
         </Button>
       </Section>

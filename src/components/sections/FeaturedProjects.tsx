@@ -26,7 +26,7 @@ export default function FeaturedProjects({
 
   const content = (
     <>
-      <div className='animate-enter flex max-w-3xl flex-col gap-3'>
+      <div className='animate-fade-in flex max-w-3xl flex-col gap-3 [--fade-in-delay:200ms]'>
         <SectionHeading id='featured-projects-heading' className='pb-0'>
           Featured projects
         </SectionHeading>
@@ -35,7 +35,7 @@ export default function FeaturedProjects({
         </p>
       </div>
       <div
-        className='animate-enter divide-line border-line mt-10 divide-y border-y'
+        className='animate-fade-in divide-line border-line mt-10 divide-y border-y [--fade-in-delay:300ms]'
         aria-labelledby='featured-projects-heading'
       >
         {featuredProjects.map((project, index) => (
@@ -121,7 +121,7 @@ export default function FeaturedProjects({
         ))}
       </div>
       {showBrowseAll && (
-        <div className='animate-enter flex justify-start'>
+        <div className='animate-fade-in flex justify-start [--fade-in-delay:500ms]'>
           <Button
             className='my-8 sm:my-10'
             href='/projects'

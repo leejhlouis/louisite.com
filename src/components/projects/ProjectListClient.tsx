@@ -31,7 +31,7 @@ export default function ProjectListClient({
   )
 
   return (
-    <div className='animate-enter mt-16 sm:mt-20'>
+    <div className='animate-fade-in mt-16 [--fade-in-delay:500ms] sm:mt-20'>
       <section id='more-projects' className='scroll-mt-20' aria-labelledby='more-projects-heading'>
         <div className='mb-6 max-w-2xl'>
           <Heading2 id='more-projects-heading' className='pb-0'>

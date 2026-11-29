@@ -24,6 +24,8 @@ Treat `PRODUCT.md` and `DESIGN.md` as sources of truth. Preserve the LOUI**SITE*
 
 Maintain the warm neutral, violet-accented system in both themes. Use semantic light/dark token pairs without changing hierarchy or geometry. Reserve violet for interactive signals. Use Geist for reading and Geist Mono for labels or code. Follow the 4 px spacing rhythm and 6 px, 8 px, 12 px, and 16 px radius scale. Prefer borders, tone, translucency, and blur over heavy shadows. Preserve keyboard focus, reduced motion, responsive layouts, and narrow reading widths.
 
+**Non-negotiable:** Preserve the existing fade-in with its upward motion and staggered timing, and keep the homepage hero’s animated gradient on “web interfaces” and “backend systems.” Keep content visible before hydration and honor reduced motion with a still gradient and no entrance animation.
+
 ## Testing guidelines
 
 No automated test framework or coverage target exists. Run `pnpm lint`, `pnpm typecheck`, and `pnpm build`. Check affected routes in both themes, at mobile and desktop widths, with keyboard navigation and reduced motion. Name future tests `*.test.ts` or `*.test.tsx`.

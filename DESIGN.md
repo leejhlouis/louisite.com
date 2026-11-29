@@ -264,8 +264,8 @@ editorial shadow. Theme and menu actions use bordered 12px icon buttons.
 
 ### Hero Highlight
 
-Hero emphasis uses the semantic signal violet as a static text color. This keeps the strongest
-statement inside the one-accent system and remains still for reduced-motion users.
+Hero emphasis uses a rotating violet-to-indigo gradient on “web interfaces” and “backend
+systems.” The gradient stays still for reduced-motion users.
 
 ### Entry Motion
 

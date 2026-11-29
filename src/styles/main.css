@@ -141,13 +141,15 @@ code[data-theme*=' '] span {
   }
 
   @media (prefers-reduced-motion: no-preference) {
-    .animate-start .animate-enter {
-      animation: enter 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    .animate-start .animate-fade-in,
+    .animate-start .animate-fade-in-children > * {
+      animation: fade-in 560ms cubic-bezier(0.22, 1, 0.36, 1) var(--fade-in-delay, 0ms) backwards;
     }
   }
 
-  @keyframes enter {
+  @keyframes fade-in {
     from {
+      opacity: 0;
       transform: translateY(18px);
     }
   }
@@ -161,5 +163,33 @@ code[data-theme*=' '] span {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@property --hero-highlight-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.hero-highlight {
+  color: transparent;
+  background-clip: text;
+  background-image: linear-gradient(
+    var(--hero-highlight-angle, 0deg),
+    light-dark(#6d28d9, #c4a0ff),
+    light-dark(#4338ca, #818cf8)
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-highlight {
+    animation: rotate-hero-highlight 1800ms steps(24) infinite;
+  }
+}
+
+@keyframes rotate-hero-highlight {
+  to {
+    --hero-highlight-angle: 360deg;
   }
 }
