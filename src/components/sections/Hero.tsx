@@ -42,7 +42,7 @@ export default function Hero() {
           </InlineLink>{' '}
           specializing in Spring Boot and Next.js.
         </p>
-        <div className='flex flex-wrap gap-3'>
+        <div className='animate-fade-in flex flex-wrap gap-3 [--fade-in-delay:400ms]'>
           <Button icon={<RiArrowDownLine />} iconPosition='right' href='#projects' variant='filled'>
             View projects
           </Button>
