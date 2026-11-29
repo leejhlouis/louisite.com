@@ -2,17 +2,17 @@
 
 ## Project structure and module organization
 
-This Next.js 15 portfolio uses React, TypeScript, MDX, and Tailwind CSS. Routes live in `src/app/`; `(main)` contains the primary pages. Organize reusable UI under `src/components/`. Put hooks in `src/hooks/`, data in `src/constants/`, types in `src/types/`, utilities in `src/utils/`, and posts in `src/content/posts/`. Store assets in `public/` and global styles in `src/styles/main.css`.
+This Next.js portfolio uses React, TypeScript, MDX, and Tailwind CSS. Routes live in `src/app/`; `(main)` contains the primary pages. Organize reusable UI under `src/components/`. Put hooks in `src/hooks/`, data in `src/constants/`, types in `src/types/`, utilities in `src/utils/`, and posts in `src/content/posts/`. Store assets in `public/` and global styles in `src/styles/main.css`.
 
 ## Build, test, and development commands
 
-- `npm install` installs dependencies from `package-lock.json`.
-- `npm run dev` starts the local server at `http://localhost:3000`.
-- `npm run build` catches compilation and type errors.
-- `npm run start` serves the production build.
-- `npm run lint` checks TypeScript and TSX with zero warnings allowed.
-- `npm run prettier:check` verifies formatting; `npm run prettier:write` applies it.
-- `npx tsc --noEmit` runs strict TypeScript validation.
+- `pnpm install --frozen-lockfile` installs dependencies from `pnpm-lock.yaml`.
+- `pnpm dev` starts the local server at `http://localhost:3000`.
+- `pnpm build` catches compilation and type errors.
+- `pnpm start` serves the production build.
+- `pnpm lint` checks TypeScript and TSX with zero warnings allowed.
+- `pnpm format:check` verifies formatting; `pnpm format` applies it.
+- `pnpm typecheck` runs strict TypeScript validation.
 
 ## Coding style and naming conventions
 
@@ -26,7 +26,7 @@ Maintain the warm neutral, violet-accented system in both themes. Use semantic l
 
 ## Testing guidelines
 
-No automated test framework or coverage target exists. Run `npm run lint`, `npx tsc --noEmit`, and `npm run build`. Check affected routes in both themes, at mobile and desktop widths, with keyboard navigation and reduced motion. Name future tests `*.test.ts` or `*.test.tsx`.
+No automated test framework or coverage target exists. Run `pnpm lint`, `pnpm typecheck`, and `pnpm build`. Check affected routes in both themes, at mobile and desktop widths, with keyboard navigation and reduced motion. Name future tests `*.test.ts` or `*.test.tsx`.
 
 ## Commit and pull request guidelines
 

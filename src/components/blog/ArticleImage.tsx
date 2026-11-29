@@ -24,8 +24,8 @@ export default function ArticleImage({ className, height, width, ...props }: Art
       sizes='(min-width: 768px) 768px, 100vw'
       onLoad={() => setIsLoaded(true)}
       className={clsx(
-        'h-auto w-full scale-105 transition-[filter,transform] duration-500 ease-out',
-        isLoaded ? 'scale-100 blur-0' : 'blur-md',
+        'h-auto w-full transition-[filter,scale] duration-500 ease-out',
+        isLoaded ? 'blur-0 scale-100' : 'scale-105 blur-md',
         className
       )}
     />

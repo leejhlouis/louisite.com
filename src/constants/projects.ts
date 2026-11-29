@@ -53,7 +53,7 @@ const projects: ProjectProps[] = [
     techStacks: ['Next.js', 'TypeScript', 'Spotify API'],
     otherTechStacks: ['Tailwind CSS', 'HTML/CSS', 'JavaScript', 'React', 'Spotify API'],
     caseStudy: true,
-    category: 'Front-end development',
+    category: 'Full-stack development',
     links: getLinks('spotify-top5', 'https://spotifytop5.louisite.com')
   },
   {
@@ -257,7 +257,7 @@ const projects: ProjectProps[] = [
     category: 'Project management',
     techStacks: ['Bootstrap', 'PHP', 'Project management'],
     otherTechStacks: ['HTML/CSS', 'JavaScript'],
-    links: getLinks('himti.or.id', 'https://himti.or.id/')
+    links: getLinks('himti.or.id')
   },
   {
     slug: 'javascript30',
@@ -323,7 +323,7 @@ const projects: ProjectProps[] = [
     description: "A movie ticket-booking Android app. Built for Mobile Programming's final exam.",
     category: 'Android app development',
     techStacks: ['Java', 'Android SDK', 'Android Studio'],
-    links: getLinks('cinema-cgp')
+    links: []
   },
   {
     slug: 'tokoku',

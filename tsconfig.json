@@ -36,8 +36,7 @@
     "./dist/types/**/*.ts",
     "./next-env.d.ts",
     "d.ts",
-    "dist/types/**/*.ts",
-    "dist/dev/types/**/*.ts"
+    "./dist/dev/types/**/*.ts"
   ],
   "exclude": ["./node_modules"]
 }

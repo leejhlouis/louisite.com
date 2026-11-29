@@ -13,8 +13,9 @@ export default function AnimatedSection({ id = '', className = '', children }: C
 
   return (
     <div ref={ref}>
-      <Section id={id} className={className}>{children}</Section>
+      <Section id={id} className={className}>
+        {children}
+      </Section>
     </div>
   )
 }
-  

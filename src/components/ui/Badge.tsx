@@ -3,12 +3,12 @@ import { cva } from 'class-variance-authority'
 import BadgeProps from '@/types/components/BadgeProps'
 
 const badgeVariants = cva(
-  'inline-flex w-fit items-center rounded-lg bg-signal/10 px-2 py-1 font-mono text-xs font-semibold text-signal transition-colors duration-200',
+  'inline-flex w-fit items-center rounded-lg border px-2 py-1 font-mono text-xs font-semibold transition-colors duration-200',
   {
     variants: {
       active: {
-        true: 'border border-signal bg-signal text-canvas',
-        false: ''
+        true: 'border-signal bg-signal text-canvas',
+        false: 'bg-signal/10 text-signal border-transparent'
       }
     },
     defaultVariants: {

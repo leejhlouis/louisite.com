@@ -49,8 +49,6 @@
     --muted: 99 91 108;
     --line: 210 202 214;
     --signal: 109 40 217;
-    --highlight-from: 109 40 217;
-    --highlight-to: 67 56 202;
   }
 
   .dark {
@@ -62,8 +60,6 @@
     --muted: 171 162 181;
     --line: 61 55 69;
     --signal: 196 160 255;
-    --highlight-from: 196 160 255;
-    --highlight-to: 129 140 248;
   }
 
   html {
@@ -144,17 +140,16 @@ code[data-theme*=' '] span {
     text-wrap: pretty;
   }
 
-  .animate-fade-in {
-    opacity: 0;
-    transform: translateY(18px);
-    transition:
-      opacity 560ms cubic-bezier(0.22, 1, 0.36, 1),
-      transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
+  @media (prefers-reduced-motion: no-preference) {
+    .animate-start .animate-enter {
+      animation: enter 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
   }
 
-  .animate-start .animate-fade-in {
-    opacity: 1;
-    transform: translateY(0);
+  @keyframes enter {
+    from {
+      transform: translateY(18px);
+    }
   }
 }
 

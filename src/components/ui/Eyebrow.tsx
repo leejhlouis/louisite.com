@@ -6,7 +6,7 @@ export default function Eyebrow({ id, className, children }: ComponentProps) {
     <p
       id={id}
       className={clsx(
-        'font-mono text-[0.65rem] font-semibold uppercase tracking-[0.18em] text-muted',
+        'text-muted font-mono text-[0.65rem] font-semibold tracking-[0.18em] uppercase',
         className
       )}
     >

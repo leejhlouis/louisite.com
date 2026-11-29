@@ -3,3 +3,7 @@ dist
 .next
 .source
 pnpm-lock.yaml
+
+# Local artifacts and generated framework types
+.local/
+next-env.d.ts

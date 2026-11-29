@@ -15,7 +15,7 @@ export default function Hero() {
         <SystemMap variant='orbit' />
       </div>
       <div className='flex max-w-4xl flex-col space-y-6'>
-        <p className='animate-fade-in text-muted pb-0 font-mono text-sm font-semibold lg:text-base'>
+        <p className='animate-enter text-muted pb-0 font-mono text-sm font-semibold lg:text-base'>
           Hey, I&apos;m{' '}
           <SlidingInUnderline type='secondary' height='lg'>
             Louis Gustavo
@@ -23,7 +23,7 @@ export default function Hero() {
         </p>
         <h1
           className={clsx(
-            'animate-fade-in delay-200!',
+            'animate-enter',
             'text-ink text-4xl text-balance lg:text-6xl',
             'font-bold tracking-tight wrap-break-word'
           )}
@@ -31,7 +31,7 @@ export default function Hero() {
           3+ years building <HighlightText>web interfaces</HighlightText> and{' '}
           <HighlightText>backend systems.</HighlightText>
         </h1>
-        <p className={clsx('animate-fade-in text-muted max-w-2xl pb-0 delay-300! lg:text-lg')}>
+        <p className={clsx('animate-enter text-muted max-w-2xl pb-0 lg:text-lg')}>
           Software Engineer at{' '}
           <InlineLink href='https://traveloka.com' inverted>
             Traveloka
@@ -46,7 +46,7 @@ export default function Hero() {
             About me
           </Button>
         </div>
-        <SocialMediaLinks className={clsx('animate-fade-in delay-500!', 'mt-6')} />
+        <SocialMediaLinks className={clsx('animate-enter', 'mt-6')} />
       </div>
     </FadeInSection>
   )

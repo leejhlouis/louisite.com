@@ -152,7 +152,7 @@ export default function ThemeSwitcher() {
 
 When the theme is toggled, the `dark` class on the HTML tag will be toggled and the theme stored on the local storage will be changed. Then, the state `isDark` is also changed as it's used to determine the icon inside the theme switcher button (I use `remixicon-react` library for the icons).
 
-For the `IconButton` component, you may check the [file](https://github.com/leejhlouis/louisite/blob/main/src/components/common/ThemeSwitcher.tsx).
+For the `IconButton` component, see the [implementation at the time](https://github.com/leejhlouis/louisite/blob/11bb26a2e5ba752634ea5ef693ff1c1892e7a595/src/components/common/reusable/button/IconButton.tsx). The [original theme switcher](https://github.com/leejhlouis/louisite/blob/11bb26a2e5ba752634ea5ef693ff1c1892e7a595/src/components/common/ThemeSwitcher.tsx) shows how it was used.
 
 ### Glassmorphism UI design
 
@@ -400,7 +400,7 @@ Tailwind CSS classes are too long and it keeps making my code messy. To avoid th
     className,
     'group/underline flex w-fit items-center space-x-1 transition duration-300 ease-in-out',
     {
-      'font-extrabold text-primary-dark dark:text-white': active,
+      'text-primary-dark font-extrabold dark:text-white': active,
       'font-semibold': !active
     },
     {

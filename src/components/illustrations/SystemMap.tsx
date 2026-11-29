@@ -45,7 +45,7 @@ export default function SystemMap({
       viewBox='0 0 400 240'
       aria-hidden='true'
       focusable='false'
-      className={clsx('h-full w-full text-line', className)}
+      className={clsx('text-line h-full w-full', className)}
     >
       <rect
         x='0.5'

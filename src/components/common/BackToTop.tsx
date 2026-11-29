@@ -5,7 +5,7 @@ import Button from '@/components/ui/button/Button'
 
 export default function BackToTop() {
   const scrollToTop = (): void => {
-    window.scrollTo({ top: 0, behavior: 'smooth' })
+    window.scrollTo({ top: 0 })
   }
 
   return (

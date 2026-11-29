@@ -59,13 +59,13 @@ documentation for individual projects may live in the corresponding GitHub repos
 ## Evidence on Hand
 
 - Current role and professional summary in `src/app/layout.tsx`,
-  `src/components/sections/Hero.tsx`, and `src/app/(main)/about/page.mdx`.
+  `src/components/sections/Hero.tsx`, and `src/app/(main)/about/About.mdx`.
 - Employment, education, leadership, skills, and contact details in
-  `src/app/(main)/about/page.mdx`.
+  `src/app/(main)/about/About.mdx`.
 - Project descriptions, technologies, source repositories, and live links in
-  `src/constants/projects.tsx`.
+  `src/constants/projects.ts`.
 - A long-form account of the portfolio's purpose and evolution in
-  `src/content/posts/how-i-built-my-portfolio.mdx` and `README.md`.
+  `src/content/posts/how-i-build-my-portfolio-site-with-react-typescript-and-tailwind-css.mdx` and `README.md`.
 - Public GitHub, LinkedIn, and email contact paths in `src/constants/`.
 - No verified testimonials, client endorsements, performance benchmarks, or quantified project
   outcomes are currently present; future work must not fabricate them.

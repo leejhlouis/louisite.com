@@ -34,3 +34,6 @@ dist-ssr
 .next
 .source
 .seo-cache
+
+# Next.js generated types
+next-env.d.ts

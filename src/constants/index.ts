@@ -13,7 +13,4 @@ const navItems: NavItemsProps[] = siteRoutes.map(route => ({
   isNew: route.href === '/blog'
 }))
 
-export {
-  social,
-  navItems
-}
+export { social, navItems }

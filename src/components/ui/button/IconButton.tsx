@@ -17,12 +17,12 @@ const IconButton = forwardRef<HTMLButtonElement, IconButtonProps>(function IconB
       {...buttonProps}
       className={clsx(
         className,
-        'touch-target group flex h-9 w-9 items-center justify-center rounded-xl border border-line/70 bg-surface/10 text-ink',
-        'transition-colors duration-200 hover:border-signal hover:text-signal'
+        'touch-target group border-line/70 bg-surface/10 text-ink flex h-9 w-9 items-center justify-center rounded-xl border',
+        'hover:border-signal hover:text-signal transition-colors duration-200'
       )}
     >
       <span className='sr-only'>{screenReaderText}</span>
-      <span className='transition-colors group-hover:text-signal'>{icon}</span>
+      <span className='group-hover:text-signal transition-colors'>{icon}</span>
     </button>
   )
 })
